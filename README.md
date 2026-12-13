@@ -109,6 +109,8 @@
 
 <h2 align="center">⚙️ GitHub Stats ⚙️</h2>
 
+[![committers.top badge](https://user-badge.committers.top/philippines/EruzaDev.svg)](https://user-badge.committers.top/philippines/EruzaDev)
+
 <br/>
 
 <div align="center">
